@@ -174,6 +174,17 @@ function nameOk() {
   return ok;
 }
 
+// 手机上的菜单 / the menu on phones and tablets
+function setMenu(open) {
+  $('header').classList.toggle('open', open);
+  $('#menu').setAttribute('aria-expanded', open);
+  $('#menu').textContent = open ? t('关闭', 'Close') : t('菜单', 'Menu');
+}
+$('#menu').addEventListener('click', () => setMenu(!$('header').classList.contains('open')));
+$('#nav').addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+document.addEventListener('click', e => { if (!e.target.closest('header')) setMenu(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('header').classList.contains('open')) { setMenu(false); $('#menu').focus(); } });
+
 const page = () => { const h = location.hash.slice(1); return V[h] ? h : 'home'; };
 function render(moved) {
   const p = page(), open = moved ? [] : [...document.querySelectorAll('details')].map(d => d.open);
@@ -186,7 +197,7 @@ function render(moved) {
   $('#foot').innerHTML = `<div class="wrap"><img src="img/logo.png" alt="Zing Art Space" width="275" height="254"><p>${t('艺术不只是技巧，更是一种生活方式', 'More than skills, it’s a way of life')}</p>
     <p>${PHONES.map(x => `<a ${ext} href="https://wa.me/${x[1]}">WhatsApp ${x[0]}</a>`).join('<br>')}<br><a ${ext} href="${FB}">Facebook zing.artspace</a></p></div>`;
   sync();
-  const cur = $('#nav [aria-current]'); if (cur) $('#nav').scrollLeft = cur.offsetLeft - $('#nav').offsetLeft - 40;
+  setMenu(false);
   if (moved) { scrollTo(0, 0); $('#main').focus({ preventScroll: true }); }
 }
 

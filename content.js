@@ -38,7 +38,7 @@ const BRANCHES = [
       [['水墨画与书法', 'Ink painting and calligraphy'], 0, [[3, ['7–9pm']]]],
     ],
     fees: [[['儿童班', 'Kids'], [[4, 230], [12, 600], [15, 720]]], [['中级班', 'Intermediate'], [[4, 260], [12, 650], [15, 800]]], [['成人班', 'Adults'], [[4, 270], [8, 500]]],
-      [['水墨画与书法，7–12岁', 'Ink and calligraphy, 7–12'], [[4, 220], [12, 600]]], [['水墨画与书法，13岁以上', 'Ink and calligraphy, 13+'], [[4, 250], [12, 700]]]],
+      [['水墨画与书法，7–12岁', 'Ink and calligraphy, 7⁠–⁠12'], [[4, 220], [12, 600]]], [['水墨画与书法，13岁以上', 'Ink and calligraphy, 13+'], [[4, 250], [12, 700]]]],
     notes: [REG130, PACK, ['水墨画与书法班的报名费也是 RM130，Zing 绘画班的学生免收。', 'Ink and calligraphy also has a RM130 registration fee, waived for students in our painting classes.']] },
   { id: 'cheras', n: ['Cheras（康乐）', 'Cheras (Taman Connaught)'], full: ['Cheras（康乐）', 'Cheras (Taman Connaught)'], img: ['b-cheras', 'b-cherasb'], c: [1, 1, 1],
     a: 'No. 4, Jalan Bee Eng 4, Taman Taynton View, 56000 Kuala Lumpur', near: ['青涩学堂', 'At 青涩学堂 (Pusat Jagaan Epal Hijau)'],
@@ -196,7 +196,7 @@ const VIDEOS = [
 
 // 主页的教学理念 / our teaching philosophy, on the home page
 const IDEA = {
-  n: ['<span>每个学生都不同，</span><span>教法也不同</span>', 'Every student is different, so we teach differently'],
+  n: ['<span>每个学生都不同，</span><span>教法也不同</span>', '<span>Every student is different,</span> <span>so we teach differently</span>'],
   d: ['我们看每位学生的性格、能力和需求，灵活安排教学。有人需要多一点鼓励，有人想挑战更难的画，课程都可以跟着调整。', 'We look at each student’s personality, ability and needs, and plan lessons flexibly around them. Some need more encouragement and some want a harder challenge. The lessons adjust to both.'],
   list: [
     { page: 'courses', img: 'v-portrait', n: ['各种画种都教', 'All kinds of art'], d: ['素描、水彩、丙烯、动漫、插画、水墨画，都可以学。', 'Sketching, watercolour, acrylic, anime, illustration and ink painting.'] },
