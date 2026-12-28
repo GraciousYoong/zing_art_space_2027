@@ -52,10 +52,12 @@ const fees = b => {
 const V = {
   home: () => `
   <section class="hero"><div class="wrap">
-    <h1>${t('用艺术<br>看见更广阔的世界', 'Art for a<br>brighter tomorrow')}</h1>
+    <h1>${t('<span>用艺术看见</span><span>更广阔的世界</span>', '<span>Art for a</span> <span>brighter tomorrow</span>')}</h1>
     <div><p>${t('儿童、中级与成人美术课。可以到分行上课，也可以在线上或家里学。', 'Art classes for children, intermediate students and adults. Learn at a branch, online or at home.')}</p>
     <p class="row">${btn('contact', '预约试课', 'Book a trial')}${btn('courses', '看课程', 'See courses', 'line')}</p></div>
   </div>${screenArt()}</section>
+  <section class="wrap idea"><div><h2>${t(IDEA.n)}</h2><p>${t(IDEA.d)}</p></div>
+    <ul>${IDEA.list.map(x => `<li><a href="#${x.page}"><img src="img/${x.img}.jpg" alt=""><span><strong>${t(x.n)}</strong>${t(x.d)}</span></a></li>`).join('')}</ul></section>
   <section class="ages">
     <a class="kid" href="#courses"><b>4–12</b><span><strong>${t('儿童绘画班', 'Kids’ art classes')}</strong>${t('不用模板，教技巧，也让孩子画自己的想法。', 'No templates. We teach technique and let children draw their own ideas.')}</span></a>
     <a class="adult" href="#courses"><b>13+</b><span><strong>${t('中级与成人绘画班', 'Intermediate and adult classes')}</strong>${t('素描、水彩、动漫、透视和水墨画。', 'Sketching, watercolour, anime, perspective and ink painting.')}</span></a>

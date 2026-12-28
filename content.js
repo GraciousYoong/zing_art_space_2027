@@ -193,3 +193,14 @@ const VIDEOS = [
     { img: 'e-ipoh4', n: TRIPS[0].n, video: TRIPS[0].video },
   ] },
 ];
+
+// 主页的教学理念 / our teaching philosophy, on the home page
+const IDEA = {
+  n: ['<span>每个学生都不同，</span><span>教法也不同</span>', 'Every student is different, so we teach differently'],
+  d: ['我们看每位学生的性格、能力和需求，灵活安排教学。有人需要多一点鼓励，有人想挑战更难的画，课程都可以跟着调整。', 'We look at each student’s personality, ability and needs, and plan lessons flexibly around them. Some need more encouragement and some want a harder challenge. The lessons adjust to both.'],
+  list: [
+    { page: 'courses', img: 'v-portrait', n: ['各种画种都教', 'All kinds of art'], d: ['素描、水彩、丙烯、动漫、插画、水墨画，都可以学。', 'Sketching, watercolour, acrylic, anime, illustration and ink painting.'] },
+    { page: 'branches', img: 'b-ss2b', n: ['舒服的学习环境', 'A good place to learn'], d: ['画室明亮宽敞，墙上挂着画作，可以安心画画。', 'Bright, roomy studios with art on the walls, where you can settle in and paint.'] },
+    { page: 'teachers', img: 'e-show1', n: ['专业的老师', 'Professional teachers'], d: ['每位老师都有自己擅长的画种，也有教学经验。', 'Each teacher has their own specialities and teaching experience.'] },
+  ],
+};
