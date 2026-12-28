@@ -105,7 +105,7 @@ const V = {
   ${fee(fold('学费', 'Fees', `<table class="fee"><tbody>${HOME.f.map(f => `<tr><th scope="row">${t(f[0], f[1])}</th><td><span><b>${f[2]}</b></span></td></tr>`).join('')}</tbody></table><p class="note">${t(HOME.n)}</p>`))}</div></section>${cta()}`,
 
   branches: () => head(t('分行', 'Branches'), t('每班人数有限，名额会变，请先 WhatsApp 我们预约。', 'Classes are small and places change, so please WhatsApp us to book first.')) +
-  jump(BRANCHES.map(b => [b.id, b.n])) + BRANCHES.map(b => `
+  BRANCHES.map(b => `
   <section class="wrap branch" id="${b.id}"><div class="pic">${b.img.map(i => `<img src="img/${i}.jpg" alt="${t(b.n) + t(' 画室', ' studio')}">`).join('')}</div>
   <div class="info"><h2>${t(b.full)}</h2>${chips(b.c)}<address>${b.a}${b.near ? '<br>' + t(b.near) : ''}</address>
   <p class="links"><a ${ext} href="${b.map || 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(b.a)}">${t('在 Google 地图打开', 'Open in Google Maps')}</a>${b.video ? `<a ${ext} href="${b.video}">${t('看路线视频', 'Watch the route video')}</a>` : ''}</p>
